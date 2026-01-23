@@ -1,0 +1,16 @@
+# Node.js
+node_modules/
+
+# dotenv
+.env
+
+# Build directories
+/dist/
+/build/
+
+# Log files
+/logs/
+
+# IDE directories
+/.idea/
+/.vscode/
